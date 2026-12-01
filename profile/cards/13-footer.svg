@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="88" viewBox="0 0 1280 88" role="img" aria-label="Footer">
+<title>Footer</title>
+<defs>
+
+    <clipPath id="footerTypeClip">
+      <rect class="f-clip" x="0" y="0" width="0.00" height="34"/>
+    </clipPath>
+    
+<style>
+@font-face{font-family:'Fragment Mono';font-weight:400;font-style:normal;src:url('data:font/woff;base64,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') format('woff');}
+*{
+box-sizing:border-box;
+}
+
+    .f-clip {
+      animation: footType 10s steps(59, end) infinite;
+    }
+    @keyframes footType {
+      0%, 4% { width: 0px; }
+      42%, 86% { width: 601.62px; }
+      94%, 100% { width: 0px; }
+    }
+    .f-cur {
+      animation: footCurX 10s steps(59, end) infinite, footBlink 0.75s steps(2, start) infinite;
+    }
+    @keyframes footCurX {
+      0%, 4% { transform: translateX(0px); }
+      42%, 86% { transform: translateX(601.62px); }
+      94%, 100% { transform: translateX(0px); }
+    }
+    @keyframes footBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}.anim-only{display:none !important;}.static-show{opacity:1 !important;transform:none !important;}}
+</style>
+</defs>
+
+    <rect x="0.75" y="0.75" width="1278.50" height="86.50" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+    <text x="244.5" y="50" font-family="'Fragment Mono', monospace" font-size="16.5" fill="#FF8A3D">shaijo@github:~$ </text>
+    <g transform="translate(417.9, 28)">
+      <g clip-path="url(#footerTypeClip)">
+        <text x="0" y="22" font-family="'Fragment Mono', monospace" font-size="16.5" fill="#F3EEE6">Thanks for stopping by — let&#x27;s build something that scales.</text>
+      </g>
+      <rect class="f-cur" x="4.00" y="4" width="10" height="21" rx="2" fill="#FF8A3D"/>
+    </g>
+    
+</svg>

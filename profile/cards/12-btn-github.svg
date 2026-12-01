@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="60" viewBox="0 0 172 60" role="img" aria-label="GitHub">
+<title>GitHub</title>
+<defs>
+
+    <linearGradient id="btnGlow0" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3EEE6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F3EEE6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F3EEE6" stop-opacity="0"/>
+    </linearGradient>
+    
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-style:normal;src:url('data:font/woff;base64,d09GRgABAAAAAAc4AA8AAAAACTwAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAGFAAAABwAAAAcABgADUdQT1MAAAYwAAAAjQAAARAs5yWyR1NVQgAABsAAAAApAAAAKrj6uPRPUy8yAAABzAAAAFEAAABgZsJXklNUQVQAAAbsAAAASgAAAFZkxFO4Y21hcAAAAkgAAABGAAAAVADXAXhnYXNwAAAGDAAAAAgAAAAIAAAAEGdseWYAAAKoAAACAgAAAiZmvpstaGVhZAAAAVgAAAA2AAAANiQDRydoaGVhAAABkAAAACAAAAAkBk4BDWhtdHgAAAIgAAAAKAAAACgRvQHYbG9jYQAAApAAAAAWAAAAFgOXAs9tYXhwAAABsAAAABoAAAAgABEAQG5hbWUAAASsAAABTAAAAs5LL2ihcG9zdAAABfgAAAATAAAAIP+fADIAAQAAAAEAQs3ACuRfDzz1AAMD6AAAAADbDUujAAAAAOc0t4UADv/yApsC6AABAAYAAgAAAAAAAHicY2BkYGBe9O8TAwPTZQa+/7ZMsxmAIiiACwCKMwVeeJxjYGRgYOBi0GNgYhAAYhAPAYB8AAeHAFIAAHicY2BhcmXaw8DKwMDUxRTBwMDgDaEZ4xiMGK2BotxsrCwsTAxMLEA5RgYk4BjiE8SwgEGBoZR50b9PDAwsHYwTYGqYeJmmACkFBl4A+TILCQAAAAKRAEkC0QAxAtMASQJ+AEIBFQA0ARQAQgGNAA4CbgA7AOYAAAAAABR4nGNgYGBiYGBgBmIRIMkIplkYHIA0DwMHUI6FQYHBgyGJIZOh9P9/oKgCgzuYV/L///8X/3f9X/h/9v9JYH1wAADGKRBGAAAAAAAAAD4AVgCZAKQAsADYAP0A/QETAAB4nCWRz2sTURDH503IxjRma7LZJJi4afLWbNx2t232l9gaNcTSNEatIVCIhSoqgr0UbAW10AoVPbmHCoI38VLwv/DYm1cPHkQUxIuNFyGJs3h5fGd47zuf+T5gMDv6jW/xHegA4VK57Ng1tKoKZiIm8pIgyCmFatf1uFNMcI+LyK4u77YmO4+vz99ePIMvULugue1KxryoT13ScJvF7mDyhNsVW683Oru9mbzdNHXdzc3ebc91z+ZOnZ++Pzw4mF/WgUETAF/iPsQAigmyT1h0Wgn2d/jF91nxFZOGv3B/+IfFBut0FerEuoKHcBKM/7Qaj9AjOSUIESvgTqcDrRGvXS7zkhiSA362U10yoxJ75AsxIR03Fmbqa459a0u187mqmq0o6TGxYIrakvMGDz9kvXOFalNrPO12njS2tMW1hUqyoOmSlHGMPIxGYAPAV/yBZQiTEiA6wWiXOulPGIcQgEU71H2MD46oL476bB2fEXNA7Djcozg9z5ItmcupdFDIgsDCK50r6BSUUPzG3l6JSzxesI+v3vu2kcy2Njc/qxPHos/HBPKbowymaE4GIEN+NCowqaHnWAmu0f/0b6765nReV8aZ/5Alx43L4vYOU4b9ditfbWg/B0fva9dOk1MKe/ARvwfpS+Rku5QfxfdANwx90jCwx0tcVXlR/QcArnKXAAB4nJWRTy8DURTFf29aUn83Nl12JURMOyWirJTERhCRdiEWo50WaQ1mKuHj+ByWPo2lT+DM6yuim8rLnTn3vHPPvTMXWOCVHCY/A7wrhtiwrGyIPQp8OJzjgE+H81TMlsNTNEzH4Wl88zbEBorG1RrDvOc57DHrLTpc+PE3cxS8osNL0pfYJ+aeZx65ocs1KSWqVBRVoXMxkd51e9+StkcoXcYdioulj0h4YGC5U8vdCres0574VB6x+ET5iu2QqmPCDmWdrnwzxYArfNuhLza0vj3dRapMbfdQU5al+jvJ6oTT1e19m0B9KjoBu5rvnCPOhMY9xh3Wvz0m/R8jfcN+R6KamDvxv2fo0lFVbJUJF2J9aooNHV+1EU9ssyZdtpWa8kDPDpf/nPlEfz21+lB5yU7zIkVTMdp9U6ht9xGwafXHdnf9rOYL+FNuF3icY2BmAIP/cxiMGLAAACqDAdEAAAEAAf//AA8AAQAAAAwAAAAAAAAAAgACAAEABAABAAYABwABeJx9jjEOwjAMRV+clAJCVcXYiYGZgTMgJkYugAQTqAPqGbh2+TYdKxIl9n+29U0C1uw5Yqfz5Urzug09DUWcccTr6fl49yw9i1dYSZnmtlIm1k7xoNjGbKbT3UnnqJWpI7HQb9yja+AjXfP/2Cybo77x72zCyT2znNwjBcmxv89WQWrlTioRVb/njQvjAAAAeJxjYGRgYOBiUGPQYGBycfMJYeDLSSzJY5BgYAGKM/z/zwAHAG2XBV0AAAB4nB2JQQqAMADD0goyEDyoZ1/gswbupuBg4Nt8nNsopIEgRGAAts4DX/fzqmqJOcmonClLmJGFnZbQxNyuzlqJ3V0R/MEPVvIHMAAA') format('woff');}
+*{
+box-sizing:border-box;
+}
+
+    .glow-line {
+      transform-origin: 86.0px 55px;
+      animation: glowPulse 3.2s ease-in-out 0.00s infinite;
+    }
+    @keyframes glowPulse {
+      0%, 100% { transform: scaleX(0.55); opacity: 0.55; }
+      50% { transform: scaleX(1.0); opacity: 1; }
+    }
+    
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}.anim-only{display:none !important;}.static-show{opacity:1 !important;transform:none !important;}}
+</style>
+</defs>
+
+    <a href="https://github.com/ShaijoGeorge" target="_blank">
+      <rect x="0.75" y="0.75" width="170.50" height="58.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+      <g transform="translate(46.16,19.00) scale(0.83333)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F3EEE6"/></g>
+      <text x="75.2" y="35" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6">GitHub</text>
+      <rect class="glow-line" x="18" y="53" width="136" height="3" rx="1.5" fill="url(#btnGlow0)"/>
+    </a>
+    
+</svg>

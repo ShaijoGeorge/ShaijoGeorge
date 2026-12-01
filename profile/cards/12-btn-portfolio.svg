@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="60" viewBox="0 0 172 60" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<defs>
+
+    <linearGradient id="btnGlow3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD45C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFD45C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFD45C" stop-opacity="0"/>
+    </linearGradient>
+    
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-style:normal;src:url('data:font/woff;base64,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') format('woff');}
+*{
+box-sizing:border-box;
+}
+
+    .glow-line {
+      transform-origin: 86.0px 55px;
+      animation: glowPulse 3.2s ease-in-out 1.05s infinite;
+    }
+    @keyframes glowPulse {
+      0%, 100% { transform: scaleX(0.55); opacity: 0.55; }
+      50% { transform: scaleX(1.0); opacity: 1; }
+    }
+    
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}.anim-only{display:none !important;}.static-show{opacity:1 !important;transform:none !important;}}
+</style>
+</defs>
+
+    <a href="https://shaijogeorge.vercel.app/" target="_blank">
+      <rect x="0.75" y="0.75" width="170.50" height="58.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+      <g transform="translate(39.59,19.00) scale(0.83333)"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.93 6h-3.17a14.4 14.4 0 0 0-1.32-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04A12.4 12.4 0 0 1 13.78 8h-3.56A12.4 12.4 0 0 1 12 4.04zM4.26 14a7.8 7.8 0 0 1 0-4h3.38a16.5 16.5 0 0 0-.14 2c0 .68.05 1.35.14 2H4.26zm.81 2h3.17a14.4 14.4 0 0 0 1.32 3.56A8.03 8.03 0 0 1 5.07 16zm3.17-8H5.07a8.03 8.03 0 0 1 4.49-3.56A14.4 14.4 0 0 0 8.24 8zM12 19.96A12.4 12.4 0 0 1 10.22 16h3.56A12.4 12.4 0 0 1 12 19.96zM14.34 14H9.66a14.5 14.5 0 0 1-.16-2c0-.69.06-1.35.16-2h4.68c.1.65.16 1.31.16 2s-.06 1.35-.16 2zm.22 5.56A14.4 14.4 0 0 0 15.88 16h3.17a8.03 8.03 0 0 1-4.49 3.56zM16.36 14c.09-.65.14-1.32.14-2s-.05-1.35-.14-2h3.38a7.8 7.8 0 0 1 0 4h-3.38z" fill="#FFD45C"/></g>
+      <text x="68.6" y="35" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6">Portfolio</text>
+      <rect class="glow-line" x="18" y="53" width="136" height="3" rx="1.5" fill="url(#btnGlow3)"/>
+    </a>
+    
+</svg>

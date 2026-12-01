@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="60" viewBox="0 0 172 60" role="img" aria-label="Email">
+<title>Email</title>
+<defs>
+
+    <linearGradient id="btnGlow2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9EB1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF9EB1" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FF9EB1" stop-opacity="0"/>
+    </linearGradient>
+    
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-style:normal;src:url('data:font/woff;base64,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') format('woff');}
+*{
+box-sizing:border-box;
+}
+
+    .glow-line {
+      transform-origin: 86.0px 55px;
+      animation: glowPulse 3.2s ease-in-out 0.70s infinite;
+    }
+    @keyframes glowPulse {
+      0%, 100% { transform: scaleX(0.55); opacity: 0.55; }
+      50% { transform: scaleX(1.0); opacity: 1; }
+    }
+    
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}.anim-only{display:none !important;}.static-show{opacity:1 !important;transform:none !important;}}
+</style>
+</defs>
+
+    <a href="mailto:shaijokuttikkatt@gmail.com" target="_blank">
+      <rect x="0.75" y="0.75" width="170.50" height="58.50" rx="14" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+      <g transform="translate(51.23,19.00) scale(0.83333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#FF9EB1"/></g>
+      <text x="80.2" y="35" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="15" fill="#F3EEE6">Email</text>
+      <rect class="glow-line" x="18" y="53" width="136" height="3" rx="1.5" fill="url(#btnGlow2)"/>
+    </a>
+    
+</svg>
