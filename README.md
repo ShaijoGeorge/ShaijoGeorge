@@ -9,8 +9,13 @@ Software Engineer from Kerala, India · ERP/CRM & mobile apps
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,php,py,symfony,postgres,mysql,supabase,flutter,tailwind,bootstrap&theme=dark">
-  <img alt="React, PHP, Python, Symfony, PostgreSQL, MySQL, Supabase, Flutter, Tailwind CSS, Bootstrap" src="https://skillicons.dev/icons?i=react,php,py,symfony,postgres,mysql,supabase,flutter,tailwind,bootstrap&theme=light" height="36">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=php,symfony,mysql,vue,react,flutter,dart,python,postgres,supabase,tailwind,bootstrap&amp;theme=dark">
+  <img
+    alt="PHP, Symfony, MySQL, Vue.js, React, Flutter, Dart, Python, PostgreSQL, Supabase, Tailwind CSS, Bootstrap"
+    src="https://skillicons.dev/icons?i=php,symfony,mysql,vue,react,flutter,dart,python,postgres,supabase,tailwind,bootstrap&amp;theme=light"
+    height="36">
 </picture>
 
 <br><br>
