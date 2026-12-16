@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ShaijoGeorge/ShaijoGeorge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Shaijo George 👋
 
-Here are some ideas to get you started:
+Software Engineer from Kerala, India · ERP/CRM & mobile apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://shaijogeorge.vercel.app/) · [LinkedIn](https://linkedin.com/in/shaijogeorge)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,php,py,symfony,postgres,mysql,supabase,flutter,tailwind,bootstrap&theme=dark">
+  <img alt="React, PHP, Python, Symfony, PostgreSQL, MySQL, Supabase, Flutter, Tailwind CSS, Bootstrap" src="https://skillicons.dev/icons?i=react,php,py,symfony,postgres,mysql,supabase,flutter,tailwind,bootstrap&theme=light" height="36">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ShaijoGeorge&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=dark&bg_color=00000000">
+  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ShaijoGeorge&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&theme=default&bg_color=00000000" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ShaijoGeorge&layout=compact&langs_count=8&hide_border=true&theme=dark&bg_color=00000000">
+  <img alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShaijoGeorge&layout=compact&langs_count=8&hide_border=true&theme=default&bg_color=00000000" height="165">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ShaijoGeorge&hide_border=true&theme=dark&background=00000000">
+  <img alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=ShaijoGeorge&hide_border=true&theme=default&background=00000000">
+</picture>
+
+</div>
